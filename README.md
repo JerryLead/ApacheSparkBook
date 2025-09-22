@@ -26,3 +26,4 @@
 
 感谢参与本书初稿讨论和审阅的各位朋友，包括亚马逊的纪树平博士、腾讯的朱锋博士、阿里巴巴的沈雯婷、中国科学院软件研究所的李慧、王栋、叶星彤、康锴等同学，以及 Databricks 的 Xiao Li 博士及其团队。同时，也感谢广大读者对 GitHub 上 [SparkInternals](https://github.com/JerryLead/SparkInternals) 技术文档的支持和反馈意见。
 
+Added a new feature called as feature1 
